@@ -1,0 +1,45 @@
+# Operating-system and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Python build, cache, and virtual-environment files
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.venv/
+.venv*/
+venv/
+env/
+
+# Secrets: commit only the safe template
+.env
+.env.*
+!.env.example
+frontend/.streamlit/secrets.toml
+.streamlit/secrets.toml
+
+# Runtime output and generated reports
+*.log
+backend/logs/
+reports/
+exports/
+*.pdf
+
+# Local data and model artifacts
+*.csv
+*.pkl
+*.safetensors
+*.joblib
+ml model/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
